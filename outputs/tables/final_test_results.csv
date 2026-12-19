@@ -1,0 +1,2 @@
+model,MAE_kWh,RMSE_kWh,WAPE_percent,mean_error_kWh,high_consumption_MAE_kWh,high_consumption_mean_error_kWh,low_consumption_MAE_kWh,high_day_count,low_day_count,baseline_improvement_percent
+Naive lag_7,3.7640000000000002,5.65950351179324,27.509592545222,0.6430000000000001,9.933333333333335,9.933333333333335,3.207142857142857,3,7,0.0

@@ -1,0 +1,5 @@
+case_type,day,day_name,actual_kwh,prediction_kwh,error_kwh,absolute_error_kwh,absolute_percentage_error,error_direction
+En yüksek tüketimli gün,2016-05-13,Friday,24.28,14.51,9.770000000000001,9.770000000000001,40.23887973640857,Düşük tahmin
+En düşük tüketimli gün,2016-05-20,Friday,9.32,24.28,-14.96,14.96,160.51502145922746,Yüksek tahmin
+En büyük pozitif hata,2016-05-26,Thursday,21.17,10.08,11.090000000000002,11.090000000000002,52.38545111006141,Düşük tahmin
+En büyük negatif hata,2016-05-20,Friday,9.32,24.28,-14.96,14.96,160.51502145922746,Yüksek tahmin

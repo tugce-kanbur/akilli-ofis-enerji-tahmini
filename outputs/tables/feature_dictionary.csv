@@ -1,0 +1,20 @@
+özellik,kaynak,hesaplama,birim,tahmin_anında_mevcut
+day_of_week,day,Haftanın gün numarası,-,Evet
+is_weekend,day,Cumartesi veya pazar ise 1,0/1,Evet
+month,day,Tarihin ay numarası,1-12,Evet
+season,month,Ay değerinden mevsim türetimi,-,Evet
+lag_1,daily_energy_kwh,y(t-1),kWh,Evet
+lag_7,daily_energy_kwh,y(t-7),kWh,Evet
+rolling_mean_3,daily_energy_kwh,"mean(y(t-1), ..., y(t-3))",kWh,Evet
+rolling_mean_7,daily_energy_kwh,"mean(y(t-1), ..., y(t-7))",kWh,Evet
+rolling_std_7,daily_energy_kwh,"std(y(t-1), ..., y(t-7))",kWh,Evet
+rolling_max_7,daily_energy_kwh,"max(y(t-1), ..., y(t-7))",kWh,Evet
+T_out_mean_lag_1,T_out,Önceki günün ortalama dış sıcaklığı,°C,Evet
+T_out_min_lag_1,T_out,Önceki günün minimum dış sıcaklığı,°C,Evet
+T_out_max_lag_1,T_out,Önceki günün maksimum dış sıcaklığı,°C,Evet
+outdoor_temperature_range_lag_1,T_out,Önceki gün maksimum - minimum sıcaklık,°C,Evet
+RH_out_mean_lag_1,RH_out,Önceki günün ortalama dış nemi,%,Evet
+RH_out_std_lag_1,RH_out,Önceki günün dış nem standart sapması,yüzde puan,Evet
+indoor_outdoor_temperature_gap_lag_1,T1 ve T_out,Önceki gün iç sıcaklık - dış sıcaklık,°C,Evet
+daily_lights_kwh_lag_1,lights,Önceki günün lights toplamı / 1000,kWh,Evet
+windspeed_mean_lag_1,Windspeed,Önceki günün ortalama rüzgâr hızı,m/s,Evet

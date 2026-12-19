@@ -1,0 +1,7 @@
+özellik,geçerli_kayıt,pearson,spearman
+lag_7,129,0.125,0.13
+lag_1,135,0.101,0.158
+rolling_std_7,129,-0.002,0.011
+rolling_mean_3,133,-0.088,0.023
+rolling_max_7,129,-0.1,-0.04
+rolling_mean_7,129,-0.212,-0.112

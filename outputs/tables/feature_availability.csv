@@ -1,0 +1,9 @@
+özellik,kaynak,hesaplama,birim,tahmin_anında_mevcut
+day_of_week / is_weekend / month / season,day,Takvimden türetildi,-,Evet
+lag_1,daily_energy_kwh,y(t-1),kWh,Evet
+lag_7,daily_energy_kwh,y(t-7),kWh,Evet
+rolling_mean_3,daily_energy_kwh,"y(t-1), y(t-2), y(t-3) ortalaması",kWh,Evet
+rolling_mean_7 / std_7 / max_7,daily_energy_kwh,t-1 ile t-7 arasındaki geçmiş tüketimler,kWh,Evet
+T_out_mean_lag_1 ve diğer hava lagları,Günlük hava ölçümleri,Bir önceki günün ölçümü,"Değişkene göre °C, %, m/s",Evet
+daily_lights_kwh_lag_1,lights,Bir önceki günün aydınlatma toplamı,kWh,Evet
+Aynı gün gerçekleşmiş hava ve lights,Ham ölçümler,Tahmin edilen günün gerçekleşmiş değeri,Değişkene göre,Hayır - ana modelde kullanılmayacak

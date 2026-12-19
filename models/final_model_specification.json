@@ -1,0 +1,13 @@
+{
+    "model_name": "Naive lag_7",
+    "target": "daily_energy_kwh",
+    "prediction_rule": "Tahmin edilen günün tüketimi, 7 gün önceki günlük tüketim değerine eşittir.",
+    "required_feature": "lag_7",
+    "required_history_days": 7,
+    "target_unit": "kWh/day",
+    "validation_mae_kwh": 2.58,
+    "test_mae_kwh": 3.764,
+    "test_rmse_kwh": 5.6595,
+    "test_wape_percent": 27.5096,
+    "selection_note": "Model doğrulama MAE değerine göre seçildi. Final test model seçiminde kullanılmadı."
+}
