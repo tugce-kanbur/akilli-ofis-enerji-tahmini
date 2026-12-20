@@ -39,7 +39,7 @@ Akilli_Ofis_Enerji_Tahmini/
 
 1. `01_data_quality.ipynb`: Veri sözleşmesi, kalite kontrolleri, günlük kapsama ve Wh-kWh dönüşümü.
 2. `02_eda_features.ipynb`: Keşifsel analiz, takvim/geçmiş/hava özellikleri ve hedef sızıntısı kontrolü.
-3. `03_modeling_evaluation.ipynb`: Kronolojik ayrım, baseline, Ridge ve HistGradientBoosting karşılaştırması, final test ve hata analizi.
+3. `03_modeling_evaluation.ipynb`: Kronolojik ayrım, Lag-1/Lag-7 baseline, Ridge, HistGradientBoosting ve Random Forest karşılaştırması, final test ve hata analizi.
 
 Notebook'lar bu sırayla çalıştırılmalıdır. İlk notebook `daily_energy.csv`, ikinci notebook `model_features.csv` üretir; üçüncü notebook bu dosyayı kullanır.
 
@@ -72,7 +72,7 @@ Beklenen temel kontroller:
 
 ## Model kararı
 
-Doğrulama döneminde Naive lag-7 yaklaşımı Ridge ve HistGradientBoosting modellerinden daha düşük MAE üretmiştir. Bu nedenle final tahmin kuralı, ertesi günün tüketimini yedi gün önceki aynı günün tüketimine eşitlemektir. Model düzenli haftalık örüntülerde faydalı olmakla birlikte ani tüketim sıçramalarında insan kontrolü gerektirir.
+Doğrulama dönemindeki MAE değerleri Naive lag-7 için 2,580 kWh, Random Forest için 2,889 kWh, Ridge için 2,915 kWh, Naive lag-1 için 3,071 kWh ve HistGradientBoosting için 3,364 kWh olmuştur. Random Forest diğer makine öğrenmesi modellerinden daha iyi sonuç verse de lag-7 baseline'ını geçememiştir. Bu nedenle final tahmin kuralı, ertesi günün tüketimini yedi gün önceki aynı günün tüketimine eşitlemektir. Model düzenli haftalık örüntülerde faydalı olmakla birlikte ani tüketim sıçramalarında insan kontrolü gerektirir.
 
 ## Sınırlılıklar
 
