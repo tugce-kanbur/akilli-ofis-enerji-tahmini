@@ -31,7 +31,6 @@ Akilli_Ofis_Enerji_Tahmini/
 |   |-- predictions/
 |   `-- tables/
 |-- report/                   # Teslim raporu
-|-- src/
 |-- requirements.txt
 `-- README.md
 ```
